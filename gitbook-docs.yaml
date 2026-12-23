@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Private Messaging Tutorial
+  structure:
+    - type: space
+      key: space-pm-tutorial
+      title: XOOPS Private Messaging Tutorial
+      path: pm-tutorial
+      default: true
+      content:
+        directory: ./
